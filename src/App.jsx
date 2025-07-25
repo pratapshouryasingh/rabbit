@@ -16,9 +16,7 @@ export default function App() {
         <div className="flex-1">
           <ChatBot />
         </div>
-
-      
-          {/* Health Resources Section */}
+        <div>
           <HealthResources />
         </div>
       </main>
